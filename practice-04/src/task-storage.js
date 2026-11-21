@@ -18,9 +18,6 @@ function isValidTask(task) {
   return true;
 }
 
-// Все функции принимают объект storage явно, чтобы их можно было проверить
-// без обращения к глобальному window.localStorage.
-
 export function isValidTaskList(value) {
   if (!Array.isArray(value)) return false;
   const seen = new Set();

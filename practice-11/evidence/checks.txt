@@ -1,0 +1,549 @@
+BEGIN
+CREATE TABLE
+CREATE FUNCTION
+CREATE FUNCTION
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+DO
+ n  |                       label                       | result 
+----+---------------------------------------------------+--------
+  1 | 3 категории                                       | PASS
+  2 | 12 задач                                          | PASS
+  3 | Исходные id задач                                 | PASS
+  4 | Категории ПР10                                    | PASS
+  5 | Два integer identity BY DEFAULT                   | PASS
+  6 | Обязательные поля NOT NULL                        | PASS
+  7 | Тип boolean                                       | PASS
+  8 | Первичные ключи                                   | PASS
+  9 | Индекс начинается с category_id                   | PASS
+ 10 | Дубликат PK категории                             | PASS
+ 11 | UNIQUE имени категории                            | PASS
+ 12 | NULL категории                                    | PASS
+ 13 | Пустая категория                                  | PASS
+ 14 | Пробельная категория                              | PASS
+ 15 | Пробелы по краям категории                        | PASS
+ 16 | Длинная категория                                 | PASS
+ 17 | Положительный id категории                        | PASS
+ 18 | Дубликат PK задачи                                | PASS
+ 19 | NULL названия                                     | PASS
+ 20 | Пустое название                                   | PASS
+ 21 | Пробельное название                               | PASS
+ 22 | Пробелы по краям названия                         | PASS
+ 23 | Длинное название                                  | PASS
+ 24 | Положительный id задачи                           | PASS
+ 25 | Недопустимый приоритет                            | PASS
+ 26 | NULL приоритета                                   | PASS
+ 27 | NULL category_id                                  | PASS
+ 28 | Внешний ключ INSERT                               | PASS
+ 29 | Внешний ключ UPDATE                               | PASS
+ 30 | Удаление используемой категории запрещено         | PASS
+ 31 | NULL completed                                    | PASS
+ 32 | Некорректный UPDATE целиком отклонён              | PASS
+ 33 | После ошибки строка не изменилась                 | PASS
+ 34 | Комбинированный фильтр                            | PASS
+ 35 | Поиск по кириллице без учёта регистра             | PASS
+ 36 | FK имеет ON DELETE RESTRICT                       | PASS
+ 37 | Sequence категорий синхронизирована               | PASS
+ 38 | LEFT JOIN сохраняет пустую категорию              | PASS
+ 39 | Sequence задач синхронизирована                   | PASS
+ 40 | completed по умолчанию false; длина 100 разрешена | PASS
+ 41 | Удалённый id не используется повторно             | PASS
+(41 rows)
+
+ passed 
+--------
+     41
+(1 row)
+
+ROLLBACK
+BEGIN
+CREATE TABLE
+CREATE FUNCTION
+CREATE FUNCTION
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ expect_error 
+--------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+ assert_true 
+-------------
+ 
+(1 row)
+
+DO
+ n  |                       label                       | result 
+----+---------------------------------------------------+--------
+  1 | 3 категории                                       | PASS
+  2 | 12 задач                                          | PASS
+  3 | Исходные id задач                                 | PASS
+  4 | Категории ПР10                                    | PASS
+  5 | Два integer identity BY DEFAULT                   | PASS
+  6 | Обязательные поля NOT NULL                        | PASS
+  7 | Тип boolean                                       | PASS
+  8 | Первичные ключи                                   | PASS
+  9 | Индекс начинается с category_id                   | PASS
+ 10 | Дубликат PK категории                             | PASS
+ 11 | UNIQUE имени категории                            | PASS
+ 12 | NULL категории                                    | PASS
+ 13 | Пустая категория                                  | PASS
+ 14 | Пробельная категория                              | PASS
+ 15 | Пробелы по краям категории                        | PASS
+ 16 | Длинная категория                                 | PASS
+ 17 | Положительный id категории                        | PASS
+ 18 | Дубликат PK задачи                                | PASS
+ 19 | NULL названия                                     | PASS
+ 20 | Пустое название                                   | PASS
+ 21 | Пробельное название                               | PASS
+ 22 | Пробелы по краям названия                         | PASS
+ 23 | Длинное название                                  | PASS
+ 24 | Положительный id задачи                           | PASS
+ 25 | Недопустимый приоритет                            | PASS
+ 26 | NULL приоритета                                   | PASS
+ 27 | NULL category_id                                  | PASS
+ 28 | Внешний ключ INSERT                               | PASS
+ 29 | Внешний ключ UPDATE                               | PASS
+ 30 | Удаление используемой категории запрещено         | PASS
+ 31 | NULL completed                                    | PASS
+ 32 | Некорректный UPDATE целиком отклонён              | PASS
+ 33 | После ошибки строка не изменилась                 | PASS
+ 34 | Комбинированный фильтр                            | PASS
+ 35 | Поиск по кириллице без учёта регистра             | PASS
+ 36 | FK имеет ON DELETE RESTRICT                       | PASS
+ 37 | Sequence категорий синхронизирована               | PASS
+ 38 | LEFT JOIN сохраняет пустую категорию              | PASS
+ 39 | Sequence задач синхронизирована                   | PASS
+ 40 | completed по умолчанию false; длина 100 разрешена | PASS
+ 41 | Удалённый id не используется повторно             | PASS
+(41 rows)
+
+ passed 
+--------
+     41
+(1 row)
+
+ROLLBACK
+ id |            title             | completed | priority | category_id | category_name 
+----+------------------------------+-----------+----------+-------------+---------------
+  1 | Изучить функции              | t         | medium   |           1 | Учёба
+  4 | Подготовить модель задач     | f         | high     |           2 | Проект
+  7 | Проверить методы массивов    | f         | low      |           1 | Учёба
+ 10 | Оформить README              | t         | medium   |           3 | Организация
+ 13 | Разобрать Promise            | f         | high     |           1 | Учёба
+ 16 | Проверить учебный API        | t         | high     |           2 | Проект
+ 19 | Описать контракт запросов    | f         | medium   |           3 | Организация
+ 22 | Подготовить демонстрацию     | f         | low      |           2 | Проект
+ 25 | Исправить обработку ошибок   | t         | high     |           2 | Проект
+ 28 | Добавить фильтры API         | f         | medium   |           2 | Проект
+ 31 | Сверить отчёт                | t         | low      |           3 | Организация
+ 34 | Провести рефакторинг клиента | f         | high     |           2 | Проект
+(12 rows)
+
+ id |            title             | completed | priority | category_id 
+----+------------------------------+-----------+----------+-------------
+  4 | Подготовить модель задач     | f         | high     |           2
+ 34 | Провести рефакторинг клиента | f         | high     |           2
+(2 rows)
+
+ id |           title           | completed | priority | category_id 
+----+---------------------------+-----------+----------+-------------
+  7 | Проверить методы массивов | f         | low      |           1
+ 16 | Проверить учебный API     | t         | high     |           2
+(2 rows)
+
+ id |    name     | total 
+----+-------------+-------
+  1 | Учёба       |     3
+  2 | Проект      |     6
+  3 | Организация |     3
+(3 rows)
+
+ id |    name     | completed | active 
+----+-------------+-----------+--------
+  1 | Учёба       |         1 |      2
+  2 | Проект      |         2 |      4
+  3 | Организация |         2 |      1
+(3 rows)
+
+ id |  name  | total 
+----+--------+-------
+  2 | Проект |     6
+(1 row)
+
+ id |          title           | completed | priority | categoryId 
+----+--------------------------+-----------+----------+------------
+  4 | Подготовить модель задач | f         | high     |          2
+(1 row)
+
+ priority | total 
+----------+-------
+ high     |     5
+ medium   |     4
+ low      |     3
+(3 rows)
+
+BEGIN
+ id | completed 
+----+-----------
+  4 | f
+(1 row)
+
+ id | completed 
+----+-----------
+  4 | t
+(1 row)
+
+UPDATE 1
+ROLLBACK
+ id | completed 
+----+-----------
+  4 | f
+(1 row)
+

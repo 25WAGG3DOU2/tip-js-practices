@@ -1,0 +1,13 @@
+
+> tip-practice-13@1.0.0 test:db
+> node --env-file-if-exists=.env --test tests/database/*.test.js
+
+✔ CRUD работает на отдельной учебной базе PostgreSQL (174.2385ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 386.2193

@@ -1,0 +1,47 @@
+name: Практики 13–14
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        practice: [13, 14]
+    defaults:
+      run:
+        working-directory: practice-${{ matrix.practice }}
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: tip_tasks_test
+          POSTGRES_USER: tip_app
+          POSTGRES_PASSWORD: tip_ci_password
+        options: >-
+          --health-cmd "pg_isready -U tip_app -d tip_tasks_test"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+        ports:
+          - 5432:5432
+    env:
+      DATABASE_URL: postgresql://tip_app:tip_ci_password@127.0.0.1:5432/tip_tasks_test
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: practice-${{ matrix.practice }}/package-lock.json
+      - run: npm ci
+      - run: npm run quality
+      - if: matrix.practice == 13
+        run: |
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -1 -f sql/01_schema.sql -f sql/02_seed.sql
+          npm run test:db
+      - if: matrix.practice == 14
+        run: npm run release:check
+      - if: matrix.practice == 14
+        run: docker build --tag tip-pr14:${{ github.sha }} .

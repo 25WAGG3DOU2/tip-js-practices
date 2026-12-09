@@ -1,0 +1,137 @@
+
+> tip-practice-14@1.0.0 release:check
+> npm run quality && npm run db:prepare && npm run test:db && npm run release:files
+
+
+> tip-practice-14@1.0.0 quality
+> npm run format:check && npm run lint && npm run check:markers && npm run test:coverage
+
+
+> tip-practice-14@1.0.0 format:check
+> prettier . --check
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> tip-practice-14@1.0.0 lint
+> eslint .
+
+
+> tip-practice-14@1.0.0 check:markers
+> node tools/check-test-markers.mjs
+
+Маркеры only/skip/todo не найдены.
+
+> tip-practice-14@1.0.0 test:coverage
+> node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-coverage-exclude=src/server.js --test-coverage-exclude=src/db.js --test-coverage-lines=85 --test-coverage-functions=85 --test-coverage-branches=75 tests/unit/*.test.js tests/integration/*.test.js
+
+✔ health подтверждает БД и не раскрывает Express (111.672ms)
+✔ GET списка применяет четыре фильтра (26.0745ms)
+✔ GET по id различает неверный, отсутствующий и существующий id (17.9851ms)
+✔ POST → PATCH → DELETE сохраняет контракт (47.6601ms)
+✔ debug reset доступен только при явном включении (18.6021ms)
+✔ POST отклоняет неверный media type, пустой и сломанный JSON (15.5712ms)
+✔ валидация отклоняет неизвестное поле и несуществующую категорию без изменения данных (11.5913ms)
+✔ 405 содержит Allow, а OPTIONS возвращает CORS-заголовки (11.0981ms)
+✔ SQLSTATE внешнего ключа и соединения переводятся в безопасные ошибки API (13.964ms)
+✔ гонка удаления между requireTask и PATCH возвращает 404 (10.4403ms)
+✔ GET /health/live отвечает 200 без обращения к PostgreSQL (111.7551ms)
+✔ GET /health/ready отвечает 200 и сообщает версию при доступной базе (20.698ms)
+✔ GET /health/ready отвечает 503 без внутренних деталей при отказе базы (18.0131ms)
+✔ Вариант 4: readiness получает 503 с начала shutdown до закрытия HTTP (14.6265ms)
+✔ readConfig читает полную корректную конфигурацию (3.0117ms)
+✔ readConfig использует безопасные значения по умолчанию (0.5179ms)
+✔ readConfig отклоняет отсутствие DATABASE_URL и строку из пробелов (1.1064ms)
+✔ readConfig отклоняет порт вне диапазона и нечисловой порт (0.4708ms)
+✔ readConfig принимает только true или false для ENABLE_DEBUG_RESET (0.3915ms)
+✔ shutdown прекращает приём запросов, закрывает pool и пишет итоговый лог (5.363ms)
+✔ повторный shutdown возвращает тот же promise и не закрывает ресурсы дважды (0.7088ms)
+✔ shutdown завершается ошибкой после ограниченного таймаута (30.3975ms)
+✔ logger пишет одну JSON-запись с обязательными полями (6.752ms)
+✔ logger отбрасывает события ниже настроенного уровня (0.6356ms)
+✔ logger скрывает password, authorization, cookie и connectionString (0.7687ms)
+✔ requestLogger возвращает X-Request-Id и фиксирует метод, путь, статус и durationMs (0.9154ms)
+✔ escapeLikePattern не изменяет обычный текст (2.577ms)
+✔ SELECT без фильтров не содержит WHERE и имеет порядок (2.4677ms)
+✔ SELECT нумерует все параметры в фиксированном порядке (0.9126ms)
+✔ UPDATE использует фиксированный порядок независимо от JSON (0.73ms)
+✔ escapeLikePattern экранирует %, _ и обратную косую черту (0.262ms)
+✔ SELECT не помещает пользовательский q в SQL-текст (0.2968ms)
+✔ UPDATE одного completed сохраняет значение false (0.3943ms)
+✔ UPDATE отклоняет пустой и неизвестный набор изменений (1.2539ms)
+✔ readConfig читает API_HOST и отклоняет пробельное значение (3.577ms)
+✔ readConfig применяет безопасные значения NODE_ENV, LOG_LEVEL и RELEASE_VERSION (0.5745ms)
+✔ readConfig отклоняет неизвестные environment, log level и release version (0.8979ms)
+✔ readConfig запрещает ENABLE_DEBUG_RESET=true в production (0.3907ms)
+✔ createPostgresStore требует объект с query (3.2769ms)
+✔ ping и список категорий возвращают строки драйвера (1.8409ms)
+✔ getTask возвращает строку или null и параметризует id (1.6752ms)
+✔ createTask оставляет completed базе и возвращает RETURNING (0.5124ms)
+✔ updateTask и deleteTask обрабатывают отсутствующую строку (0.7153ms)
+✔ reset выполняет COMMIT одним client и освобождает его (1.5213ms)
+✔ reset при ошибке выполняет ROLLBACK, release и пробрасывает исходную ошибку (1.0559ms)
+✔ parsePositiveId принимает диапазон integer PostgreSQL (3.0508ms)
+✔ parsePositiveId отклоняет неоднозначные и недопустимые значения (0.5411ms)
+✔ parseFilters разбирает полный набор фильтров (3.0244ms)
+✔ parseFilters возвращает нейтральные значения без query (0.3517ms)
+✔ parseFilters отклоняет неизвестный и повторённый параметр (1.1182ms)
+✔ validateTaskInput нормализует POST без изменения исходного объекта (0.8163ms)
+✔ validateTaskInput сохраняет false при частичном обновлении (0.3824ms)
+✔ validateTaskInput отклоняет не-объект, массив и null (0.5379ms)
+✔ validateTaskInput сообщает обязательные и неизвестные поля POST (0.4613ms)
+✔ validateTaskInput отклоняет пустой PATCH и несуществующую категорию (0.4468ms)
+✔ validateTaskInput проверяет границы title, priority и тип completed (0.5947ms)
+✔ Вариант 4: completed false проходит в SQL и сохраняется без потери остальных полей (5.3701ms)
+ℹ tests 57
+ℹ suites 0
+ℹ pass 57
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 772.328
+ℹ start of coverage report
+ℹ ----------------------------------------------------------------------------
+ℹ file                | line % | branch % | funcs % | uncovered lines
+ℹ ----------------------------------------------------------------------------
+ℹ src                 |        |          |         | 
+ℹ  app.js             |  95.12 |    87.50 |  100.00 | 15-16
+ℹ  config.js          | 100.00 |   100.00 |  100.00 | 
+ℹ  errors.js          |  90.67 |    61.54 |   75.00 | 13-14 26-27 35 40-41
+ℹ  health.js          | 100.00 |   100.00 |  100.00 | 
+ℹ  json-body.js       | 100.00 |    88.89 |  100.00 | 
+ℹ  lifecycle.js       | 100.00 |    92.86 |  100.00 | 
+ℹ  logger.js          | 100.00 |   100.00 |   90.91 | 
+ℹ  query-builders.js  | 100.00 |   100.00 |  100.00 | 
+ℹ  routes.js          |  92.59 |    90.48 |   91.67 | 17-18 23-24 55-56
+ℹ  store.js           |  97.96 |    93.33 |   80.00 | 22-24
+ℹ  task-resource.js   | 100.00 |   100.00 |  100.00 | 
+ℹ  task-validation.js | 100.00 |    97.78 |  100.00 | 
+ℹ  validation.js      |  82.09 |    84.62 |  100.00 | 33-34 41-42 50-55 63-64
+ℹ ----------------------------------------------------------------------------
+ℹ all files           |  96.22 |    92.08 |   93.06 | 
+ℹ ----------------------------------------------------------------------------
+ℹ end of coverage report
+
+> tip-practice-14@1.0.0 db:prepare
+> node --env-file-if-exists=.env tools/prepare-database.mjs
+
+Схема и исходные данные PostgreSQL подготовлены.
+
+> tip-practice-14@1.0.0 test:db
+> node --env-file-if-exists=.env --test tests/database/*.test.js
+
+✔ CRUD работает на отдельной учебной базе PostgreSQL (153.0543ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 377.8143
+
+> tip-practice-14@1.0.0 release:files
+> node tools/check-release-files.mjs
+
+Обязательные релизные файлы присутствуют и заполнены.

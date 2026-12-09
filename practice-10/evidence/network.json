@@ -1,0 +1,222 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 201
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/tasks/35",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/tasks/35",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/tasks/35",
+    "status": 204
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 201
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 500
+  },
+  {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 201
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 503
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?completed=false&priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/tasks/36",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?completed=false&priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 201
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 201
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/tasks/38",
+    "status": 404
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/debug/reset",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks?priority=medium",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "status": 200
+  }
+]

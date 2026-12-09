@@ -1,0 +1,6 @@
+{"host":"127.0.0.1","port":5514,"version":"1.0.0","timestamp":"2026-12-09T06:55:49.762Z","level":"info","event":"server_started"}
+{"requestId":"4c7d3afc-c732-439c-95bc-95b85a6c90a1","method":"GET","path":"/health/ready","status":200,"durationMs":5.710500000000025,"timestamp":"2026-12-09T06:55:49.810Z","level":"info","event":"http_request"}
+{"requestId":"fbfa1935-031a-49ed-8176-4e8bbae86292","method":"GET","path":"/health/live","status":200,"durationMs":0.7480000000000473,"timestamp":"2026-12-09T06:55:49.950Z","level":"info","event":"http_request"}
+{"requestId":"4027b19a-7323-4fdb-b33b-3a293f888172","method":"GET","path":"/health/ready","status":200,"durationMs":1.3601999999999634,"timestamp":"2026-12-09T06:55:49.964Z","level":"info","event":"http_request"}
+{"requestId":"976d1ef3-b60b-4681-8b01-d9853ef5c8f1","method":"GET","path":"/api/tasks","status":200,"durationMs":27.24630000000002,"timestamp":"2026-12-09T06:55:49.994Z","level":"info","event":"http_request"}
+{"requestId":"e0af0d3b-a00c-4a93-9668-b751590f86d0","method":"GET","path":"/api/tasks","status":200,"durationMs":2.041400000000067,"timestamp":"2026-12-09T06:55:50.044Z","level":"info","event":"http_request"}

@@ -1,0 +1,22 @@
+✖ Вариант 4: completed false проходит в SQL и сохраняется без потери остальных полей (2.5178ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 207.5767
+
+✖ failing tests:
+
+test at tests\unit\variant-04.test.js:5:1
+✖ Вариант 4: completed false проходит в SQL и сохраняется без потери остальных полей (2.5178ms)
+  TypeError [Error]: Нужно хотя бы одно поле изменения.
+      at buildUpdateTaskQuery (file:///C:/Users/Asus/Desktop/%D0%9A%D0%9E%D0%94%D0%95%D0%9A%D0%A1/TIP-JS%20%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8%2010%E2%80%9314/project/practice-13/src/query-builders.js:62:11)
+      at Object.updateTask (file:///C:/Users/Asus/Desktop/%D0%9A%D0%9E%D0%94%D0%95%D0%9A%D0%A1/TIP-JS%20%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8%2010%E2%80%9314/project/practice-13/src/store.js:43:39)
+      at TestContext.<anonymous> (file:///C:/Users/Asus/Desktop/%D0%9A%D0%9E%D0%94%D0%95%D0%9A%D0%A1/TIP-JS%20%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8%2010%E2%80%9314/project/practice-13/tests/unit/variant-04.test.js:18:52)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
